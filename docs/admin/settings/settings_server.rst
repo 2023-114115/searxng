@@ -10,10 +10,10 @@
        base_url: http://example.org/location  # change this!
        port: 8888
        bind_address: "127.0.0.1"
-       secret_key: "ultrasecretkey"           # change this!
+       secret_key: "lSnClLAr4vybtDpfloX4SiUtvRJMn3"           # change this!
        limiter: false
        public_instance: false
-       image_proxy: false
+       image_proxy: true
        method: "GET"
        default_http_headers:
          X-Content-Type-Options : nosniff
